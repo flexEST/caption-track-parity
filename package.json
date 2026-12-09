@@ -1,0 +1,9 @@
+{
+  "name": "caption-track-parity",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline SRT/WebVTT timing parity audit for subtitle localization",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "demo": "node parity.mjs fixtures/source.srt fixtures/translated.vtt" }
+}

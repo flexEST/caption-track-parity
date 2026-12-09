@@ -1,0 +1,19 @@
+1
+00:00:01,000 --> 00:00:03,000
+The east gate opens at six.
+
+2
+00:00:04,000 --> 00:00:05,000
+Turn left.
+
+3
+00:00:05,050 --> 00:00:06,500
+Follow the blue line.
+
+4
+00:00:08,000 --> 00:00:10,000
+Bicycles go near the ramp.
+
+5
+00:00:12,000 --> 00:00:14,000
+Please keep the aisle clear.
